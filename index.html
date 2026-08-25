@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chapa Carolina Maria de Jesus — CMJ. Representatividade, participação e transformação estudantil.">
+<title>Chapa Carolina Maria de Jesus — CMJ</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root{
+  --navy:#07162f;
+  --navy2:#0c2144;
+  --blue:#173b72;
+  --blue2:#28599b;
+  --paper:#f3f1eb;
+  --white:#ffffff;
+  --ink:#101b2e;
+  --muted:#647086;
+  --line:rgba(255,255,255,.15);
+  --shadow:0 20px 60px rgba(2,10,25,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"DM Sans",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1120px,92%);margin:auto}
+
+/* Header */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:rgba(5,18,40,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:700}
+.brand img{width:48px;height:48px;object-fit:cover;border-radius:50%;border:1px solid rgba(255,255,255,.35)}
+.brand span{font-family:"Playfair Display",serif;font-size:1.05rem}
+.nav-links{display:flex;gap:7px;align-items:center}
+.nav-links a{
+  color:#e9eef8;padding:10px 12px;border-radius:8px;font-size:.9rem;font-weight:600;
+  transition:.2s;
+}
+.nav-links a:hover,.nav-links a.active{background:rgba(255,255,255,.12);color:#fff}
+.menu{display:none;background:none;border:0;color:white;font-size:1.8rem;cursor:pointer}
+
+/* Hero */
+.hero{
+  min-height:760px;
+  padding-top:76px;
+  display:flex;align-items:center;
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 78% 28%,rgba(55,102,171,.35),transparent 28%),
+    linear-gradient(135deg,#050f24 0%,#0a1e40 55%,#102d5c 100%);
+  color:#fff;
+}
+.hero:before{
+  content:"CMJ • CMJ • CMJ • CAROLINA MARIA DE JESUS • ";
+  position:absolute;inset:12% -10% auto -5%;
+  font-family:"Playfair Display",serif;font-size:clamp(4rem,10vw,9rem);
+  font-weight:800;line-height:.9;opacity:.045;transform:rotate(-7deg);
+  white-space:nowrap;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;gap:9px;align-items:center;color:#c9d9f2;
+  text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:700;margin-bottom:20px
+}
+.eyebrow:before{content:"";width:32px;height:2px;background:#8aa8d5}
+h1{font-family:"Playfair Display",serif;font-size:clamp(3.3rem,7vw,6.4rem);line-height:.92;letter-spacing:-.04em;margin-bottom:24px}
+.hero h1 em{font-style:normal;color:#b7cbea}
+.hero p{max-width:590px;color:#d3dced;font-size:1.08rem}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:13px 20px;border-radius:7px;font-weight:700;border:1px solid transparent;transition:.2s
+}
+.btn.primary{background:#fff;color:var(--navy)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.btn.ghost{border-color:rgba(255,255,255,.35);color:white}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.hero-logo{
+  display:flex;justify-content:center;align-items:center;position:relative;
+}
+.hero-logo:after{
+  content:"";position:absolute;width:380px;height:380px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.13);box-shadow:0 0 0 28px rgba(255,255,255,.025),0 0 0 56px rgba(255,255,255,.02)
+}
+.hero-logo img{
+  width:min(420px,85vw);aspect-ratio:1;object-fit:cover;border-radius:50%;
+  position:relative;z-index:2;box-shadow:0 30px 80px rgba(0,0,0,.42);
+}
+
+/* Sections */
+section{padding:100px 0}
+.section-head{max-width:720px;margin-bottom:45px}
+.kicker{color:var(--blue2);font-weight:800;text-transform:uppercase;letter-spacing:.13em;font-size:.75rem}
+.section-head h2{font-family:"Playfair Display",serif;font-size:clamp(2.2rem,4vw,3.6rem);line-height:1.05;margin:10px 0 15px}
+.section-head p{color:var(--muted)}
+.paper{background:var(--paper)}
+.blue-section{background:var(--navy);color:#fff}
+.blue-section .section-head p{color:#bcc9dc}
+.blue-section .kicker{color:#a9c3e9}
+
+/* Carolina */
+.carolina{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.quote-card{
+  background:var(--navy);color:white;padding:45px;border-radius:2px;position:relative;box-shadow:var(--shadow)
+}
+.quote-card:before{content:"“";position:absolute;top:0;left:22px;font-family:Georgia,serif;font-size:7rem;color:#6686b8;opacity:.5}
+.quote-card p{font-family:"Playfair Display",serif;font-size:1.7rem;line-height:1.25;position:relative}
+.quote-card small{display:block;margin-top:20px;color:#b7c7df}
+.story p{color:#4f5b6f;margin-bottom:18px}
+.story strong{color:var(--navy)}
+
+/* Values */
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.value{border:1px solid #d7d9dd;padding:28px;background:#faf9f6}
+.value .num{font-family:"Playfair Display",serif;font-size:2.4rem;color:#b2bccb}
+.value h3{margin:15px 0 8px}
+.value p{color:var(--muted);font-size:.92rem}
+
+/* Members */
+.members{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.member{
+  background:#fff;border:1px solid #dde0e5;padding:22px;min-height:180px;
+  transition:.2s
+}
+.member:hover{transform:translateY(-4px);box-shadow:0 12px 35px rgba(10,28,55,.09)}
+.member-role{font-size:.72rem;text-transform:uppercase;letter-spacing:.11em;color:var(--blue2);font-weight:800}
+.member h3{font-family:"Playfair Display",serif;font-size:1.55rem;margin:8px 0}
+.member p{color:var(--muted);font-size:.92rem}
+.member.featured{background:var(--navy);color:#fff;border-color:var(--navy)}
+.member.featured .member-role{color:#a9c3e9}
+.member.featured p{color:#c4cfdf}
+
+/* Proposals */
+.proposals{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.proposal{
+  border:1px solid rgba(255,255,255,.14);padding:28px;background:rgba(255,255,255,.045);
+}
+.proposal .icon{font-size:1.35rem;margin-bottom:12px}
+.proposal h3{font-family:"Playfair Display",serif;font-size:1.45rem;margin-bottom:7px}
+.proposal p{color:#c3cedf;font-size:.93rem}
+.tag{display:inline-block;margin-top:16px;padding:5px 9px;border:1px solid rgba(255,255,255,.2);font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:#aec6e8}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact-card{background:#fff;border:1px solid #dce0e6;padding:35px}
+.contact-card h3{font-family:"Playfair Display",serif;font-size:1.8rem;margin-bottom:8px}
+.contact-card p{color:var(--muted);margin-bottom:20px}
+.contact-link{
+  display:block;background:#f2f4f7;padding:15px 17px;margin-top:9px;font-weight:700;color:var(--navy);
+}
+.contact-link:hover{background:#e7ebf1}
+.final-cta{background:var(--navy);color:#fff;text-align:center;padding:85px 20px}
+.final-cta h2{font-family:"Playfair Display",serif;font-size:clamp(2.4rem,5vw,4.5rem);line-height:1;margin-bottom:15px}
+.final-cta p{color:#c3cedf;max-width:620px;margin:0 auto 25px}
+
+/* Footer */
+footer{background:#030b19;color:#8e9db5;padding:25px 0;font-size:.82rem}
+.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.footer-row strong{color:#d9e1ed}
+
+/* Mobile */
+@media(max-width:850px){
+  .nav-links{
+    display:none;position:absolute;top:76px;left:0;right:0;
+    background:var(--navy);padding:12px 4%;flex-direction:column;align-items:stretch;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{text-align:center}
+  .menu{display:block}
+  .hero{min-height:auto;padding:140px 0 90px}
+  .hero-grid,.carolina,.contact-grid{grid-template-columns:1fr}
+  .hero-logo{order:-1}
+  .hero-logo img{width:280px}
+  .hero-logo:after{width:260px;height:260px}
+  .values{grid-template-columns:repeat(2,1fr)}
+  .members{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  section{padding:75px 0}
+  .values,.members,.proposals{grid-template-columns:1fr}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .btn{width:100%}
+  .brand span{font-size:.9rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#inicio">
+      <img src="C:\Users\Usuario\OneDrive\Desktop\Escola\logo-cmj.png" alt="Logo da Chapa Carolina Maria de Jesus">
+      <span>CHAPA CMJ</span>
+    </a>
+    <button class="menu" aria-label="Abrir menu" onclick="toggleMenu()">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#carolina">Carolina</a>
+      <a href="#chapa">A Chapa</a>
+      <a href="#membros">Membros</a>
+      <a href="#propostas">Propostas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Gestão estudantil • 2026</div>
+      <h1>Uma chapa.<br><em>Muitas vozes.</em><br>Um só propósito.</h1>
+      <p>Somos a Chapa Carolina Maria de Jesus — CMJ. Uma proposta construída para representar estudantes, fortalecer a participação e transformar ideias em ações dentro da nossa comunidade.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#propostas">Conheça nossas propostas</a>
+        <a class="btn ghost" href="#membros">Quem faz parte</a>
+      </div>
+    </div>
+    <div class="hero-logo">
+      <img src="C:\Users\Usuario\OneDrive\Desktop\Escola\logo-cmj.png="Logo oficial da Chapa Carolina Maria de Jesus - CMJ">
+    </div>
+  </div>
+</section>
+
+<section id="carolina" class="paper">
+  <div class="container carolina">
+    <div class="quote-card">
+      <p>“Quem escreve tem o direito de escrever o que pensa.”</p>
+      <small>Carolina Maria de Jesus</small>
+    </div>
+    <div class="story">
+      <div class="section-head">
+        <div class="kicker">Nossa inspiração</div>
+        <h2>Por que Carolina Maria de Jesus?</h2>
+      </div>
+      <p>Carolina Maria de Jesus foi uma escritora brasileira que transformou sua vivência, seu olhar crítico e sua escrita em uma forma de dar visibilidade a realidades que muitas vezes eram ignoradas.</p>
+      <p>Escolhemos seu nome porque acreditamos no <strong>poder da voz estudantil</strong>: ouvir diferentes experiências, reconhecer as dificuldades da comunidade e criar espaços para que todos possam participar das decisões que afetam sua vida escolar.</p>
+      <p>Assim como Carolina registrou sua realidade e não aceitou permanecer invisível, a CMJ quer incentivar estudantes a <strong>ocupar espaços, apresentar ideias e participar ativamente</strong> da construção de uma escola mais democrática, inclusiva e acolhedora.</p>
+    </div>
+  </div>
+</section>
+
+<section class="blue-section" id="chapa">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Quem somos</div>
+      <h2>Uma representação feita por estudantes.</h2>
+      <p>A CMJ reúne diferentes áreas e perspectivas para que a gestão estudantil esteja mais próxima da realidade dos alunos.</p>
+    </div>
+    <div class="values">
+      <div class="value"><div class="num">01</div><h3>Representatividade</h3><p>Dar espaço para diferentes vivências, necessidades e opiniões.</p></div>
+      <div class="value"><div class="num">02</div><h3>Participação</h3><p>Fazer com que os estudantes possam opinar, propor e acompanhar.</p></div>
+      <div class="value"><div class="num">03</div><h3>Ação</h3><p>Transformar demandas e ideias em projetos possíveis e acompanháveis.</p></div>
+      <div class="value"><div class="num">04</div><h3>Diálogo</h3><p>Construir pontes entre estudantes, setores e comunidade escolar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="membros" class="paper">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Nossa equipe</div>
+      <h2>14 estudantes, diferentes funções, uma mesma missão.</h2>
+      <p>Conheça a composição da Chapa Carolina Maria de Jesus — CMJ.</p>
+    </div>
+    <div class="members">
+      <article class="member featured"><div class="member-role">Presidência</div><h3>Anna</h3><p>Presidente — coordenação geral e representação da chapa.</p></article>
+      <article class="member featured"><div class="member-role">Presidência</div><h3>Bella</h3><p>Vice-Presidente — apoio à presidência e articulação interna.</p></article>
+      <article class="member"><div class="member-role">Gestão Interna</div><h3>Lavinia</h3><p>Secretária — organização, registros e acompanhamento administrativo.</p></article>
+      <article class="member"><div class="member-role">Gestão Interna</div><h3>Hugo</h3><p>Tesoureiro — organização e acompanhamento dos recursos.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Ademir</h3><p>Diretoria de Transporte — demandas relacionadas ao deslocamento estudantil.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Allanes</h3><p>Diretoria de Esporte e Saúde — esporte, bem-estar e qualidade de vida.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Luiza</h3><p>Diretoria de Arte e Cultura — valorização da produção cultural estudantil.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Jennie</h3><p>Diretoria de Mulheres — acolhimento, representatividade e ações de conscientização.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Mellissa</h3><p>Diretoria de Meio Ambiente — sustentabilidade e cuidado com os espaços.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Ysla</h3><p>Diretoria de Eventos — planejamento de atividades e integração.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Djeniffer</h3><p>Diretoria de Assistência Estudantil — apoio às necessidades dos estudantes.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Sophia</h3><p>Diretoria de Inclusão Social — inclusão, acessibilidade e participação.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Kauã</h3><p>Diretoria de Comunicação — informação, divulgação e diálogo com os alunos.</p></article>
+      <article class="member"><div class="member-role">Setor Específico</div><h3>Eloá</h3><p>Diretoria de Diversidade Sexual e de Gênero — respeito, acolhimento e combate à discriminação.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="blue-section" id="propostas">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">O que queremos fazer</div>
+      <h2>Propostas que começam na escuta.</h2>
+      <p>As propostas abaixo são uma base inicial e podem ser ampliadas a partir das demandas apresentadas pelos estudantes.</p>
+    </div>
+    <div class="proposals">
+      <article class="proposal"><div class="icon">◈</div><h3>Escuta Estudantil</h3><p>Criar canais simples e periódicos para receber sugestões, críticas e demandas, com retorno sobre o que foi encaminhado.</p><span class="tag">Participação</span></article>
+      <article class="proposal"><div class="icon">◎</div><h3>Rede de Acolhimento</h3><p>Fortalecer a divulgação dos espaços de apoio existentes e criar uma rede de encaminhamento para situações de vulnerabilidade.</p><span class="tag">Assistência</span></article>
+      <article class="proposal"><div class="icon">✦</div><h3>Arte, Cultura e Eventos</h3><p>Promover atividades culturais, apresentações, oficinas e eventos que valorizem os talentos e interesses dos estudantes.</p><span class="tag">Cultura</span></article>
+      <article class="proposal"><div class="icon">✚</div><h3>Esporte e Bem-Estar</h3><p>Incentivar práticas esportivas, momentos de integração e ações de conscientização sobre saúde e qualidade de vida.</p><span class="tag">Esporte</span></article>
+      <article class="proposal"><div class="icon">◌</div><h3>Meio Ambiente</h3><p>Desenvolver campanhas e ações de sustentabilidade, cuidado com os espaços e conscientização ambiental.</p><span class="tag">Sustentabilidade</span></article>
+      <article class="proposal"><div class="icon">◇</div><h3>Inclusão e Diversidade</h3><p>Promover ações educativas e canais de apoio para combater discriminação e fortalecer o respeito às diferenças.</p><span class="tag">Diversidade</span></article>
+      <article class="proposal"><div class="icon">↔</div><h3>Transporte</h3><p>Ouvir as principais dificuldades relacionadas ao transporte estudantil e organizar as demandas para encaminhamento.</p><span class="tag">Mobilidade</span></article>
+      <article class="proposal"><div class="icon">▣</div><h3>Comunicação Transparente</h3><p>Manter os estudantes informados sobre reuniões, ações, oportunidades e resultados da atuação da chapa.</p><span class="tag">Comunicação</span></article>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="paper">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Fale com a CMJ</div>
+      <h2>Quer conversar com a gente?</h2>
+      <p>Este espaço pode receber os contatos oficiais da chapa assim que forem definidos.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Instagram</h3>
+        <p>Acompanhe nossas propostas, ações e novidades.</p>
+        <a class="contact-link" href="#" onclick="return false;">@chapa.cmj</a>
+      </div>
+      <div class="contact-card">
+        <h3>E-mail</h3>
+        <p>Envie sugestões, dúvidas ou demandas para a chapa.</p>
+        <a class="contact-link" href="mailto:chapacmj@exemplo.com">chapacmj@exemplo.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+    <h2>Seu espaço também é aqui.</h2>
+    <p>A CMJ acredita que representação estudantil não é falar pelos alunos — é criar condições para que os alunos sejam ouvidos.</p>
+    <a class="btn primary" href="#contato">Faça parte dessa conversa</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <div><strong>Chapa Carolina Maria de Jesus — CMJ</strong></div>
+    <div>Representar • Ouvir • Agir • Transformar</div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById('navLinks').classList.toggle('open');
+}
+document.querySelectorAll('.nav-links a').forEach(link=>{
+  link.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open'));
+});
+const sections=[...document.querySelectorAll('main section[id]')];
+const links=[...document.querySelectorAll('.nav-links a')];
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));
+    }
+  });
+},{rootMargin:'-35% 0px -55% 0px'});
+sections.forEach(s=>observer.observe(s));
+</script>
+</body>
+</html>
